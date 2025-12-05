@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Kuantum Papers Ltd.</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <div class="logo">
+                <img src="logo.png" alt="Kuantum Papers">
+            </div>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a class="active" href="#">HOME</a></li>
+                    <li><a href="#">ABOUT US</a></li>
+                    <li><a href="http://192.168.20.27:90/">SAP PORTAL</a></li>
+                    <li><a href="#">INVESTORS</a></li>
+                    <li><a href="#">SUSTAINABILITY & CSR</a></li>
+                    <li><a href="#">MEDIA CENTRE</a></li>
+                    <li><a href="#">CAREERS</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- ================= HERO SLIDER SECTION ================= -->
+    <section class="hero">
+
+        <div class="slider">
+
+            <!-- LEFT ARROW -->
+            <button class="arrow left" onclick="prevSlide()">&#10094;</button>
+
+            <!-- ========= SLIDE 1 - VIDEO ========= -->
+            <div class="slides active">
+                <video autoplay muted loop class="hero-video">
+                    <source src="video.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <!-- ========= SLIDE 2 ========= -->
+            <div class="slides">
+                <img src="home_slide2.jpg" class="hero-image">
+
+                <div class="text-box">
+                    <span class="tag">OUR COMMITMENT</span>
+                    <h2 class="title">
+                        Producing superior quality Writing & Printing,
+                        Copier and Specialty Paper
+                    </h2>
+                </div>
+            </div>
+
+            <!-- ========= SLIDE 3 ========= -->
+            <div class="slides">
+                <img src="avg_scaled.jpg" class="hero-image">
+
+                <div class="text-box">
+                    <span class="tag">SUSTAINABLE INNOVATION</span>
+                    <h2 class="title">
+                        We are a Progressive Paper Company
+                        with Sustainability at our core
+                    </h2>
+                </div>
+            </div>
+
+            <!-- RIGHT ARROW -->
+            <button class="arrow right" onclick="nextSlide()">&#10095;</button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SUSTAINABLE MAKERS SECTION ================= -->
+    <section class="sustainable-section">
+
+        <div class="sustainable-container">
+
+            <!-- LEFT IMAGE -->
+            <div class="sustainable-image">
+                <img src="Home_image3.jpg" alt="Sustainable Paper Makers">
+            </div>
+
+            <!-- RIGHT TEXT CONTENT -->
+            <div class="sustainable-text-card">
+                <div class="sustainable-text">
+                    <h2 class="sustain-title">The Sustainable Paper Makers</h2>
+
+                    <p class="sustain-desc">
+                        We are an eco-conscious organisation, specialising in the production
+                        and marketing of superior quality Agro and Wood based paper by
+                        continuously innovating to enhance value in operations and pursue
+                        excellence. Our unwavering commitment lies in preserving precious
+                        resources and safeguarding the environment through the implementation
+                        of cutting-edge technology and sustainable practices.
+                    </p>
+                </div>
+            </div>
+
+
+        </div>
+
+    </section>
+
+    <section class="whatwedo-section">
+
+        <div class="whatwedo-container">
+
+            <!-- TEXT CARD -->
+            <div class="whatwedo-card">
+
+                <h2 class="whatwedo-title green-title animate-title">
+                    WHAT WE DO
+                </h2>
+
+                <h3 class="whatwedo-subtitle animate-title">
+                    Manufacturing Excellence
+                </h3>
+
+                <p class="whatwedo-desc animate-card">
+                    We are a leading manufacturer of high quality maplitho, creamwove,
+                    copier and specialty paper. We are driven by the philosophy of
+                    ‘Circular Economy’ in our operations. Recycling, Reusing & Regenerating
+                    the resources, to achieve our objectives — right from using agro & wood
+                    residue as our raw material to recovery & reuse of pulp making chemicals.
+                </p>
+
+                <p class="whatwedo-desc animate-card">
+                    We constantly strive and innovate to create a closed-loop system,
+                    optimizing the use of resource inputs and reducing carbon footprint.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="kuantum-earth-section">
+        <div class="kuantum-earth-bg">
+            <div class="kuantum-earth-card">
+                <h2>Kuantum for Earth</h2>
+
+                <p>
+                    Our commitment to a sustainable future is underpinned by our
+                    focus on social farm forestry initiatives, water conservation and
+                    waste management strategies. Our on-site nursery, teeming with
+                    clonal species of hardwood plants, not only serves the local
+                    farmers with a fast-growing harvest and supplementary income,
+                    but also provides us with a sustainable source of raw material.
+                    Our operations significantly conserve water through innovative
+                    technologies such as advanced water clarifiers, water treatment
+                    and rain-water harvesting. Pioneering in India, our HERB recovery
+                    boiler with SRS technology optimally processes black liquor,
+                    enabling us to recover and recycle chemicals, leading to
+                    operations that are both environmentally friendly and
+                    energy efficient.
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- STOCK PRICE -->
+            <div class="footer-column">
+                <h3 class="footer-title">STOCK PRICE</h3>
+
+                <p class="stock-line">
+                    <span class="label">NSE:</span> 93.90
+                    <span class="up-arrow">▲</span>
+                </p>
+
+                <p class="stock-line">
+                    <span class="label">BSE:</span> 93.93
+                    <span class="down-arrow"></span>
+                </p>
+
+                <p class="footer-updated">Last Updated: 05 Dec 12:02 PM</p>
+            </div>
+
+            <!-- ABOUT COMPANY -->
+            <div class="footer-column">
+                <h3 class="footer-title">ABOUT COMPANY</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Company Profile</a></li>
+                    <li><a href="#">Vision and Mission</a></li>
+                    <li><a href="#">Meet The Leaders</a></li>
+                    <li><a href="#">Accreditations & Certifications</a></li>
+                </ul>
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="footer-column">
+                <h3 class="footer-title">QUICK LINKS</h3>
+                <ul class="footer-links">
+                    <li><a href="#">News & Media</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- CONTACT INFO -->
+            <div class="footer-column">
+                <h3 class="footer-title">CONTACT INFO</h3>
+
+                <p class="footer-contact">
+                    <i class="icon">&#128506;</i>
+                    WIA Godrej Eternia 70 Industrial Area, Phase I Chandigarh 160 002
+                </p>
+
+                <p class="footer-contact">
+                    <i class="icon">&#128222;</i>
+                    +91 172 5172737
+                </p>
+
+                <p class="footer-contact">
+                    <i class="icon">&#9993;</i>
+                    kuantumcorp@kuantumpapers.com
+                </p>
+
+                <div class="footer-socials">
+                    <a href="https://www.facebook.com/KuantumPapers" target="_blank">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://twitter.com/KuantumPapers" target="_blank">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/company/kuantum-papers-ltd/" target="_blank">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/kuantumpapers/" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+
+
+            </div>
+
+        </div>
+
+        <div class="footer-line"></div>
+
+        <p class="footer-copy">© 2023 Kuantum Papers Ltd. All rights reserved.</p>
+    </footer>
+
+
+
+    <!-- ================= SLIDER SCRIPT ================= -->
+    <script>
+        let currentIndex = 0;
+        const slides = document.querySelectorAll(".slides");
+
+        function showSlide(index) {
+            slides.forEach(slide => {
+                slide.classList.remove("active");
+            });
+
+            currentIndex = (index + slides.length) % slides.length;
+            slides[currentIndex].classList.add("active");
+        }
+
+        function nextSlide() {
+            showSlide(currentIndex + 1);
+        }
+
+        function prevSlide() {
+            showSlide(currentIndex - 1);
+        }
+
+        // AUTO CHANGE EVERY 20 SECONDS
+        setInterval(nextSlide, 20000);
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("animate");
+                }
+            });
+        }, { threshold: 0.3 });
+
+        document.querySelectorAll(".sustainable-image, .sustainable-text-card")
+            .forEach(el => observer.observe(el));
+    </script>
+
+</body>
+
+</html>

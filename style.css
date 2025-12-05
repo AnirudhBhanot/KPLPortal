@@ -1,0 +1,619 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1400px;
+    margin: auto;
+    padding: 12px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    height: 48px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    color: #222;
+    letter-spacing: .5px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+    color: #2ca02c;
+}
+
+/* ================= HERO ================= */
+.hero {
+    width: 100%;
+    height: 100vh;
+    margin-top: 80px;
+    padding: 40px;
+}
+
+.slider {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+/* ================= SLIDES ================= */
+.slides {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.slides.active {
+    opacity: 1;
+    z-index: 1;
+}
+
+.hero-video,
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ================= TEXT BOX ================= */
+.text-box {
+    position: absolute;
+    left: 8%;
+    bottom: 18%;
+    max-width: 550px;
+    padding: 28px 32px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 14px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.18);
+}
+
+/* Tag Animation */
+.tag {
+    display: inline-block;
+    font-size: 20px;
+    font-weight: 900;
+    color: #16a34a;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+
+    opacity: 0;
+    transform: translateX(-40px);
+}
+
+.slides.active .tag {
+    animation: slideFromLeft 1s ease forwards;
+}
+
+/* Title Animation */
+.title {
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.25;
+    color: #111;
+
+    opacity: 0;
+    transform: translateY(-40px);
+}
+
+.slides.active .title {
+    animation: slideFromTop 1s ease forwards;
+    animation-delay: 0.4s;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes slideFromLeft {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideFromTop {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= ARROWS ================= */
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: rgba(255,255,255,0.95);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    z-index: 5;
+}
+
+.arrow.left { left: 20px; }
+.arrow.right { right: 20px; }
+
+/* ================= SUSTAINABLE MAKERS SECTION ================= */
+/* ================= SUSTAINABLE MAKERS SECTION ================= */
+.sustainable-section {
+    width: 100%;
+    padding: 90px 0;
+    background: url('texture.jpg') repeat;
+    background-size: contain;
+}
+
+/* Main container */
+.sustainable-container {
+    max-width: 1500px;
+    margin: auto;
+    padding: 0 0px; /* push image further left */
+    display: flex;
+    align-items: center;
+    gap: 120px; /* bigger gap for elegant spacing */
+}
+
+/* LEFT IMAGE */
+.sustainable-image {
+    flex: 1.2; /* makes image slightly bigger */
+}
+
+.sustainable-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+    object-fit: cover;
+    margin-left: 0; /* touches the left nicely */
+}
+
+/* CARD CONTAINER */
+.sustainable-text-card {
+    flex: 1;
+    background: #ffffff;
+    padding: 45px 50px;
+    border-radius: 14px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    max-width: 650px;
+}
+
+/* RIGHT TEXT */
+.sustainable-text {
+    width: 100%;
+}
+
+.sustain-title {
+    font-size: 46px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 22px;
+    line-height: 1.15;
+}
+
+.sustain-desc {
+    font-size: 18px;
+    line-height: 1.85;
+    color: #444;
+}
+
+/* RESPONSIVE */
+@media (max-width: 960px) {
+    .sustainable-container {
+        flex-direction: column;
+        padding: 0 20px;
+        gap: 40px;
+    }
+
+    .sustainable-text-card {
+        padding: 30px 26px;
+    }
+
+    .sustain-title {
+        font-size: 32px;
+    }
+}
+
+/* ================= ANIMATIONS FOR SUSTAINABLE SECTION ================= */
+
+/* initial hidden states */
+.sustainable-image,
+.sustainable-text-card {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+/* animate image: fade + slight zoom */
+.sustainable-image.animate {
+    opacity: 1;
+    transform: translateY(0) scale(1.09);
+}
+
+/* animate text card: fade + slide up */
+.sustainable-text-card.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.sustainable-image img {
+    transition: all 0.45s ease;
+    border-radius: 12px;
+}
+
+.sustainable-image img:hover {
+    box-shadow: 0 20px 45px rgba(0,0,0,0.18);
+    transform: scale(1.09);
+}
+
+/* Smooth hover glow on text card */
+.sustainable-text-card:hover {
+    box-shadow: 0 20px 45px rgba(0,0,0,0.18);
+    transition: box-shadow 0.4s ease;
+    transform: scale(1.09);
+}
+
+/* ================= FOOTER ================= */
+/* ------------------------------------------------------
+   SOCIAL ICONS (UPDATED + MERGED CORRECTLY)
+------------------------------------------------------- */
+.footer-socials a {
+    color: #32a852; /* Footer green */
+    font-size: 20px;
+    margin-right: 14px;
+    transition: 0.3s ease;
+}
+
+.footer-socials a:hover {
+    color: #2ecc71;
+    transform: translateY(-3px);
+}
+
+/* ------------------------------------------------------
+   MAIN FOOTER STYLING
+------------------------------------------------------- */
+.footer {
+    background: #1e2227;
+    color: #d7d7d7;
+    padding: 70px 0 30px;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.footer-container {
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    padding: 0 40px;
+}
+
+/* Column titles */
+.footer-title {
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+/* Stock lines */
+.stock-line {
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.stock-line .label {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.up-arrow {
+    color: #1ec94d;
+    font-size: 14px;
+    margin-left: 4px;
+}
+
+/* Last updated */
+.footer-updated {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #b0b0b0;
+}
+
+/* Footer links */
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin: 8px 0;
+}
+
+.footer-links a {
+    text-decoration: none;
+    font-size: 15px;
+    color: #bcdcc2;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #21a345;
+}
+
+/* Contact Info */
+.footer-contact {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 12px;
+    font-size: 15px;
+    color: #cfcfcf;
+}
+
+.icon {
+    color: #21a345;
+    font-size: 18px;
+}
+
+/* Social Icons Layout */
+.footer-socials {
+    margin-top: 12px;
+    display: flex;
+    gap: 16px;
+}
+
+/* Divider line */
+.footer-line {
+    margin: 40px auto 25px;
+    width: 100%;
+    height: 1px;
+    background: #a8a8a833;
+}
+
+/* Copyright */
+.footer-copy {
+    text-align: center;
+    color: #b4b4b4;
+    font-size: 14px;
+    letter-spacing: 0.3px;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 40px;
+        padding: 0 20px;
+    }
+}
+
+/* ================= WHAT WE DO SECTION ================= */
+/* ================= WHAT WE DO SECTION ================= */
+.whatwedo-section {
+    width: 100%;
+    padding: 90px 0;
+    background: url("texture_2.jpg") repeat;
+    background-size: cover;
+}
+
+/* Full width container */
+.whatwedo-container {
+    max-width: 1500px;
+    margin: auto;
+    padding: 0 40px;
+    display: flex;
+    justify-content: center; /* center card */
+}
+
+/* Glass-like text card */
+/* Glass-like text card */
+.whatwedo-card {
+    width: 100%;
+    max-width: 1100px;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    padding: 50px 60px;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.10);
+
+    /* MATCHING THE SUSTAINABLE IMAGE HOVER TRANSITION */
+    transition: all 0.45s ease;
+}
+
+/* Hover effect EXACTLY like sustainable-image img */
+.whatwedo-card:hover {
+    box-shadow: 0 20px 45px rgba(0,0,0,0.18);
+    transform: scale(1.09);
+}
+
+
+/* Title styling (green + bold) */
+.green-title {
+    font-size: 48px;
+    font-weight: 800;
+    color: #1dac53;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+    text-align: center; /* centered title */
+}
+
+/* Subtitle */
+.whatwedo-subtitle {
+    font-size: 26px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 30px;
+    text-align: center; /* center subtitle */
+}
+
+/* Description text */
+.whatwedo-desc {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 22px;
+}
+
+/* =========== Animations ============ */
+@keyframes fadeUp {
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-title {
+    opacity: 0;
+    transform: translateY(25px);
+    animation: fadeUp 0.9s ease forwards;
+}
+
+.animate-card {
+    opacity: 0;
+    transform: translateY(25px);
+    animation: fadeUp 0.9s ease forwards 0.3s;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+    .whatwedo-card {
+        padding: 35px 25px;
+        max-width: 100%;
+    }
+
+    .green-title {
+        font-size: 38px;
+    }
+
+    .whatwedo-subtitle {
+        font-size: 22px;
+    }
+}
+
+/* Main full-width background section */
+.kuantum-earth-section {
+    width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 60px;
+}
+
+.kuantum-earth-bg {
+    background-image: url('bg_image.jpg');  /* your bg image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 80px 0;
+    display: flex;
+    justify-content: flex-end;   /* card on the right */
+    align-items: center;
+}
+
+/* White card styling */
+.kuantum-earth-card {
+    background: #ffffff;
+    width: 45%;
+    padding: 40px 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.12);
+    margin-right: 80px;
+}
+
+/* Title styling */
+.kuantum-earth-card h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #008037;   /* same green */
+    margin-bottom: 20px;
+}
+
+/* Text styling */
+.kuantum-earth-card p {
+    font-size: 16px;
+    line-height: 1.68;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* Read More Link */
+.kuantum-earth-card .read-more {
+    font-size: 16px;
+    text-decoration: none;
+    color: #008037;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.kuantum-earth-card .read-more:hover {
+    text-decoration: underline;
+}
+
+/* Optional hover effect like your "What we do" cards */
+.kuantum-earth-card {
+    transition: all 0.45s ease;
+}
+
+.kuantum-earth-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.18);
+}
+
+/* Mobile Responsive */
+@media (max-width: 992px) {
+    .kuantum-earth-card {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    .kuantum-earth-bg {
+        justify-content: center;
+        padding: 60px 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .kuantum-earth-card {
+        width: 90%;
+        padding: 30px 25px;
+    }
+
+    .kuantum-earth-card h2 {
+        font-size: 26px;
+    }
+}
